@@ -39,6 +39,7 @@
   <a href="https://www.credly.com/badges/a33e420b-2b41-4f7f-a798-2f75b8ed6d06"><img src="https://images.credly.com/images/50b96632-6cbb-40b7-ac0e-b83f49ff7f94/image.png" width="120" alt="IBM SkillsBuild Cybersecurity Fundamentals badge"/></a>
   <p><strong>Fortinet NSE 1 Certified in Cybersecurity</strong> · <strong>Fortinet Cybersecurity and Cloud Fundamentals 1.0</strong> · Fortinet Training Institute<br/>
   <strong>Cisco Junior Cybersecurity Analyst Career Path</strong> · <strong>Cisco Ethical Hacker</strong> · <strong>Cisco Endpoint Security</strong> · <strong>Cisco Cyber Threat Management</strong> · <strong>Cisco Network Defense</strong> · Cisco Networking Academy · <strong>IBM Cybersecurity Fundamentals</strong> · IBM SkillsBuild · Nov 2026<br/>
+  <strong>Digital Forensics Specialist (Adli Bilişim Uzmanlığı, 120 hours)</strong> · Mudanya University · Jul 2025<br/>
   <sub>Penetration testing · Vulnerability assessment · Social engineering · Endpoint & host protection · Threat intelligence · Risk management · Digital forensics & incident response · Firewalls & ACLs · Cloud security · Cryptography</sub></p>
 </div>
 
